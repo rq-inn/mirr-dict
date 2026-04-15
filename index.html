@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mirr-Dict（ミルディクト）</title>
+  <meta name="theme-color" content="#247264">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./image/icon-192.png">
+  <link rel="apple-touch-icon" href="./image/icon-192.png">
+  <link rel="stylesheet" href="./css/style.css">
+  <script>
+    (function () {
+      var ua = navigator.userAgent || "";
+      var platform = navigator.platform || "";
+      var touchPhone = navigator.maxTouchPoints > 1 && /MacIntel/.test(platform);
+      var isSmartPhone = /iPhone|iPod|Android.+Mobile|Windows Phone|Mobile Safari/i.test(ua) || touchPhone;
+      if (isSmartPhone) {
+        document.documentElement.className = "unsupported-mobile";
+        document.addEventListener("DOMContentLoaded", function () {
+          document.body.innerHTML = '<main class="mobile-blocker">This app is not supported on iOS or Android.</main>';
+        });
+      }
+      window.__DICTIONARY_MAKER_IS_SMARTPHONE__ = isSmartPhone;
+    })();
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+    if ("serviceWorker" in navigator && !window.__DICTIONARY_MAKER_IS_SMARTPHONE__) {
+      window.addEventListener("load", function () {
+        var isLocalHost = /^(127\.0\.0\.1|localhost)$/.test(window.location.hostname);
+        if (isLocalHost) {
+          navigator.serviceWorker.getRegistrations().then(function (registrations) {
+            registrations.forEach(function (registration) {
+              registration.unregister().catch(function (error) {
+                console.warn(error);
+              });
+            });
+          });
+          return;
+        }
+
+        navigator.serviceWorker.register("./service-worker.js").catch(function (error) {
+          console.warn(error);
+        });
+      });
+    }
+  </script>
+  <script src="./js/app.js" type="module"></script>
+</body>
+</html>

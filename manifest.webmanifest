@@ -1,0 +1,24 @@
+{
+  "name": "Mirr-Dict（ミルディクト）",
+  "short_name": "Mirr-Dict",
+  "description": "Mirr-Dict（ミルディクト）",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf1ed",
+  "theme_color": "#247264",
+  "icons": [
+    {
+      "src": "./image/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./image/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

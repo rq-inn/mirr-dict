@@ -1,0 +1,67 @@
+key,name_L1,name_L2,name_L3
+download,Download,ダウンロード,下載
+app_title,Mirr-Dict,ミルディクト,Mirr-Dict
+app_subtitle,Make your own CSV dictionary from paired PDFs.,翻訳済みの日英PDFを左右に配置して比較作業をおこない、自分専用のCSV辞書がつくれます。,將已翻譯的雙語 PDF 左右並排比較，製作自己的 CSV 辭典。
+push_start,Start,スタート,開始
+credit,Credit,クレジット,製作資訊
+return_top,Return Top,トップへ戻る,返回首頁
+back,Back,戻る,返回
+no_file_selected,No file loaded,未読込,未讀取
+loaded_file,Loaded file,読込ファイル,已讀取檔案
+page,Page,ページ,頁
+guidance_title,Guidance,ガイダンス,導引
+guidance_body,Place translated PDFs side by side and make your own CSV dictionary.,翻訳済みの日英PDFを左右に配置して比較作業をおこない、自分専用のCSV辞書がつくれます。,將已翻譯的雙語 PDF 左右並排比較，製作自己的 CSV 辭典。
+download_dictionary_form,Download dictionary CSV form,辞書csvフォームをダウンロード,下載辭典 CSV 表單
+load_dictionary_csv,Load dictionary CSV,辞書csvを読み込む,讀取辭典 CSV
+dictionary_optional,It also works without a CSV the first time.,はじめての場合、なくても動きます。,第一次使用時沒有 CSV 也可以運作。
+pdf_left_load,Load PDF 1 (English),PDF1（英語）読込,讀取 PDF 1（英文）
+pdf_right_load,Load PDF 2 (Japanese),PDF2（日本語）読込,讀取 PDF 2（日文）
+begin,Begin,始める,開始
+drag_image_here,Drag image here,ここにドロップしてください,將圖片拖曳到此處
+main_title,Mirr-Dict Workspace,Mirr-Dict ワークスペース,Mirr-Dict 工作區
+left_pdf,PDF 1 (English),PDF1（英語）,PDF 1（英文）
+right_pdf,PDF 2 (Japanese),PDF2（日本語）,PDF 2（日文）
+language_label,Language,言語,語言
+language_box_1,English,English,English
+language_box_2,japanese,japanese,japanese
+english_box,English,English,English
+japanese_box,japanese,japanese,japanese
+register,Register,登録,登錄
+change,Change,変更,變更
+list,List,リスト,清單
+delete,Delete,削除,刪除
+csv_save,CSV Save,ＣＳＶ保存,儲存 CSV
+dictionary_list,Dictionary word list,辞書の単語リスト,辭典單字清單
+dictionary_search_placeholder,Search English / japanese,English / japanese を検索,搜尋 English / japanese
+close,Close,閉じる,關閉
+confirm,Confirm,決定,確認
+close_symbol,x,x,x
+homepage_logo_alt,RQ Adventurers' Inn,RQ Adventurers' Inn,RQ Adventurers' Inn
+startup_error,Mirr-Dict could not start.,Mirr-Dict を起動できませんでした。,無法啟動 Mirr-Dict。
+hint_title,Hint,ヒント,提示
+hint_body_1,Copy paired words into Box1 and Box2.,対になる単語をBox1とBox2へそれぞれコピペしてください,請將成對的單字分別複製到 Box1 與 Box2。
+hint_body_2,Registered words are highlighted in every PDF area.,登録するとPDFの全ての部分にハイライト処理がされます,登錄後會在 PDF 的所有區域加上醒目標示。
+hint_body_3,You can save it as CSV at the end.,最後にCSVで保存できます,最後可儲存為 CSV。
+hint_body_4,File naming rule: yyyymmdd_Dictionary.csv,命名規則　yyyymmdd_Dictionary.csv,命名規則：yyyymmdd_Dictionary.csv
+credit_line_1,This app is a utility by RQ Adventurers' Inn.,このアプリは RQ Adventurers' Inn によるツールです。,此應用程式是 RQ Adventurers' Inn 的工具。
+credit_line_2,Use it to build a personal dictionary from paired documents.,対訳資料から自分用の辞書を作成できます。,可用於從對照文件建立個人辭典。
+credit_line_3,Homepage: RQ Adventurers' Inn,ホームページ: RQ Adventurers' Inn,首頁：RQ Adventurers' Inn
+status_ready,Ready,準備完了,準備完成
+status_csv_loaded,CSV dictionary loaded.,CSV辞書を読み込みました。,已讀取 CSV 辭典。
+status_csv_saved,CSV dictionary saved.,CSV辞書を保存しました。,已儲存 CSV 辭典。
+status_entry_added,Dictionary entry registered.,辞書に登録しました。,已登錄到辭典。
+status_entry_deleted,Dictionary entry deleted.,辞書から削除しました。,已從辭典刪除。
+status_loading,Loading...,読み込み中...,載入中...
+status_pdf_loaded,PDF loaded.,PDFを読み込みました。,已讀取 PDF。
+error_csv_header,CSV must include English and japanese columns.,CSVにはEnglishとjapaneseの列が必要です。,CSV 必須包含 English 與 japanese 欄位。
+error_register_empty,Fill at least one box before registering.,登録前に少なくとも片方のBoxを入力してください。,登錄前請至少填寫一個欄位。
+error_no_pdf,Load both PDFs before starting.,始める前に両方のPDFを読み込んでください。,開始前請讀取兩個 PDF。
+error_pdf_load,PDF could not be loaded.,PDFを読み込めませんでした。,無法讀取 PDF。
+duplicate_l1_confirm,The same text exists in English. Overwrite it?,Englishに同じ文字列があります。上書きしますか。,English 中已有相同文字。要覆寫嗎？
+translation_loading,Translating...,翻訳中...,翻譯中...
+translation_done,Translation complete.,翻訳しました。,翻譯完成。
+translation_empty,No translation result.,翻訳結果がありません。,沒有翻譯結果。
+translation_unavailable,Transporter is currently disconnected.,トランスポーターは現在切断されています。,Transporter 目前已斷線。
+empty_dictionary,No saved words yet.,保存された単語はまだありません。,尚無已儲存的單字。
+template_file_name,mirr-dict-template.csv,Mirr-Dictテンプレート.csv,Mirr-Dict 範本.csv
+save_file_suffix,_Mirr-Dict.csv,_Mirr-Dict.csv,_Mirr-Dict.csv
